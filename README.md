@@ -1,4 +1,4 @@
->🚀最后更新时间: 2026-12-07 12:18:12
+>🚀最后更新时间: 2026-12-07 13:15:06
 
 # Allblue 免费节点每日更新
 
@@ -18,7 +18,7 @@
 >🚀免费订阅链接（Clash / v2rayN / 小火箭通用）
 
 ```
-https://EZsgnG.absslk.xyz/faa063f6e9670d8491bd6a278d0deeb5
+https://oOx4eP.absslk.xyz/e6111a45361bbea07f8827acb759211d
 ```
 
 ## 怎么用（3 步）
